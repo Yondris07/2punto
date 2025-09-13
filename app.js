@@ -14,7 +14,7 @@ let quotes = [
   "La disciplina es el puente entre metas y logros."
 ];
 
-// devuelve todas las frases
+// esto devuelve todas las frases
 app.get("/random/quotes", (req, res) => {
   res.json({ total: quotes.length, quotes });
 });
